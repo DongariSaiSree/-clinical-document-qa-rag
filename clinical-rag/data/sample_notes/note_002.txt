@@ -1,0 +1,57 @@
+PROGRESS NOTE - INPATIENT
+Date: 2024-02-08 | Time: 09:45
+Patient: Maria G. | MRN: 00234567 | DOB: 1978-11-22
+Attending: Dr. Robert Patel, MD | Service: Neurology
+
+CHIEF COMPLAINT: New-onset seizure with post-ictal confusion
+
+SUBJECTIVE:
+Ms. Maria G. is a 45-year-old female with a history of medically refractory epilepsy (left mesial temporal lobe epilepsy, MTLE), on levetiracetam 1500 mg BID and lamotrigine 200 mg BID, who was brought in by EMS following a witnessed generalized tonic-clonic seizure (GTC) lasting approximately 3 minutes at work. She was post-ictal on arrival and has now returned to baseline mental status. She reports missing two doses of levetiracetam over the past 3 days due to running out of medication.
+
+She denies recent illness, fever, head trauma, or alcohol use. Last seizure prior to this was 8 months ago. Seizure semiology: started with right hand automatisms, then progressed to GTC — consistent with her known seizure pattern originating from left temporal lobe.
+
+OBJECTIVE:
+Vitals: BP 128/78, HR 82, RR 14, Temp 37.1°C, O2 Sat 99% RA
+GCS: 15, fully oriented
+Neurological Exam:
+- Mental status: Alert and oriented x4, language intact, no aphasia
+- Cranial nerves: II-XII intact
+- Motor: 5/5 strength bilateral upper and lower extremities, no drift
+- Sensory: Intact to light touch and pinprick
+- Reflexes: 2+ throughout, toes downgoing bilaterally
+- Coordination: Finger-nose intact bilaterally, no ataxia
+- Gait: Normal
+
+DIAGNOSTIC RESULTS:
+- Levetiracetam level: 18 mcg/mL (therapeutic range 12-46 mcg/mL) — subtherapeutic given missed doses
+- Lamotrigine level: 8.2 mcg/mL (therapeutic range 3-14 mcg/mL) — within therapeutic range
+- CBC: WBC 9.1, Hgb 12.8, Plt 215 — normal
+- CMP: Na 138, K 3.9, glucose 102, Cr 0.8 — normal
+- Urine drug screen: Negative
+- Urine hCG: Negative
+- CT head without contrast: No acute intracranial abnormality, no hemorrhage, no mass effect. Old encephalomalacia in left hippocampal region consistent with prior MRI findings.
+- EEG (performed 4 hours after event): Interictal left temporal epileptiform discharges (sharp waves and spikes), no ictal activity captured. Consistent with left MTLE.
+
+ASSESSMENT AND PLAN:
+1. Breakthrough GTC seizure in setting of levetiracetam non-compliance
+   - IV levetiracetam 1500 mg load administered in ED
+   - Resume oral levetiracetam 1500 mg BID; 90-day supply prescribed with automatic refills
+   - Lamotrigine continued at current dose
+   - Driving restriction reviewed: patient counseled per state law (seizure-free period required before resuming driving — varies by state, minimum 6 months in this state)
+   - Patient instructed on seizure first aid to family/coworkers
+   - Epilepsy monitoring unit (EMU) admission deferred — this breakthrough felt clearly provoked by medication non-compliance
+
+2. Medication adherence counseling
+   - Social work consult placed for medication cost assistance
+   - Pharmacy notified for automatic refills
+   - Pill organizer and alarm reminder app recommended
+
+3. Safety precautions discussed in detail:
+   - No swimming alone, no baths (shower only with supervision), no operating heavy machinery
+   - Height restrictions at work (patient is a high school teacher — low-risk work environment)
+
+IMPRESSION: Provoked breakthrough GTC seizure secondary to antiepileptic drug (AED) non-compliance. No evidence of new structural lesion or metabolic etiology. Plan to optimize medication adherence.
+
+DISPOSITION: Admit for 23-hour observation, repeat EEG in AM if any clinical concern.
+
+Electronically signed: Dr. Robert Patel, MD, Neurology

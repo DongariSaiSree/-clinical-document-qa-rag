@@ -1,0 +1,46 @@
+OPERATIVE REPORT
+Date of Procedure: 2024-03-12
+Patient: Thomas R. | MRN: 00345678 | DOB: 1965-07-30
+Surgeon: Dr. Lisa Chen, MD, FACS
+Assistant Surgeon: Dr. Kevin Walsh, MD (Resident PGY-4)
+Anesthesiologist: Dr. Ahmed Hassan, MD
+Anesthesia: General endotracheal
+Procedure: Laparoscopic appendectomy
+
+PREOPERATIVE DIAGNOSIS: Acute appendicitis
+
+POSTOPERATIVE DIAGNOSIS: Acute appendicitis, non-perforated with periappendiceal inflammation
+
+INDICATION:
+Mr. Thomas R. is a 58-year-old male who presented to the emergency department with an 18-hour history of progressive right lower quadrant pain, nausea, vomiting, and fever (38.6°C). WBC on admission was 16,200/mm³ with left shift. CT abdomen/pelvis with IV contrast demonstrated an enlarged appendix measuring 10mm in diameter with periappendiceal fat stranding and a fecalith at the base, consistent with acute appendicitis without perforation. The patient was consented for laparoscopic appendectomy after informed discussion of risks, benefits, and alternatives including non-operative management with antibiotics.
+
+PROCEDURE IN DETAIL:
+The patient was brought to the operating room, placed in the supine position, and general endotracheal anesthesia was induced without difficulty. He was prepped and draped in sterile fashion. A time-out was performed confirming patient identity, procedure, site, and antibiotic prophylaxis (cefoxitin 2g IV was administered 30 minutes prior to incision).
+
+Pneumoperitoneum was established via a Veress needle in the umbilical position to an intraabdominal pressure of 15 mmHg. A 12mm trocar was placed in the umbilicus, and two 5mm trocars were placed in the suprapubic midline and left lower quadrant under direct visualization.
+
+Laparoscopic exploration demonstrated no free fluid in the peritoneal cavity. The appendix was visualized in the right lower quadrant in a retrocecal position. The appendix was edematous, hyperemic, and indurated with periappendiceal fat stranding; the base was intact with no evidence of perforation or gangrene. No other intraabdominal pathology was identified.
+
+The mesoappendix was divided using a LigaSure device. The appendiceal base was secured with two Endoloops (chromic suture, 0) and divided using laparoscopic scissors. The appendix was placed in an Endo Catch bag and extracted through the 12mm umbilical port without spillage. The port sites were irrigated and inspected for hemostasis — all hemostatic.
+
+Total operative time: 42 minutes. Estimated blood loss: <20 mL. No intraoperative complications.
+
+SPECIMENS: Appendix submitted to pathology.
+
+PATHOLOGY REPORT (Preliminary): Appendix, excised — acute suppurative appendicitis, no perforation, fecalith identified at base.
+
+POSTOPERATIVE COURSE:
+Patient awakened from anesthesia without difficulty and was extubated in the operating room. Transferred to PACU in stable condition.
+
+POSTOPERATIVE ORDERS:
+- NPO until tolerating PO, then advance as tolerated
+- IV fluids: LR at 125 mL/hr
+- Analgesia: Ketorolac 15 mg IV q6h x 24h, then transition to ibuprofen 400 mg PO TID and acetaminophen 650 mg PO q6h alternating
+- Antiemetics: Ondansetron 4 mg IV PRN
+- Ambulation: Begin evening of surgery
+- DVT prophylaxis: Sequential compression devices; Lovenox 40 mg SQ daily starting postoperative day 1 if not discharged
+
+FOLLOW-UP: The patient is expected to be discharged on postoperative day 1 if tolerating oral intake and pain is controlled. Follow-up in general surgery clinic in 2 weeks. Final pathology will be communicated to the patient at that time.
+
+Dr. Lisa Chen, MD, FACS
+Department of General Surgery

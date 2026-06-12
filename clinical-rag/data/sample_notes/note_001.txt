@@ -1,0 +1,80 @@
+DISCHARGE SUMMARY
+Patient: John D. | MRN: 00123456 | DOB: 1952-04-10 | Admission: 2024-01-15 | Discharge: 2024-01-22
+
+ATTENDING PHYSICIAN: Dr. Sarah Mitchell, MD
+SERVICE: Internal Medicine
+
+PRINCIPAL DIAGNOSIS:
+Acute decompensated heart failure (HF) with reduced ejection fraction (HFrEF), EF 30%
+
+SECONDARY DIAGNOSES:
+1. Type 2 diabetes mellitus, uncontrolled (HbA1c 9.2%)
+2. Chronic kidney disease, Stage 3b (eGFR 32 mL/min/1.73m²)
+3. Hypertension
+4. Atrial fibrillation, persistent
+5. Hyperlipidemia
+
+HISTORY OF PRESENT ILLNESS:
+Mr. John D. is a 71-year-old male with a known history of ischemic cardiomyopathy and HFrEF (EF 30%) who presented to the emergency department on 2024-01-15 with a 5-day history of progressive dyspnea on exertion, orthopnea (3-pillow), paroxysmal nocturnal dyspnea, and bilateral lower extremity edema. The patient reports 8 lb weight gain over the past week. He admits to dietary indiscretion with increased sodium intake over the holidays and states he ran out of furosemide 10 days prior to admission.
+
+On arrival, patient was in mild-to-moderate respiratory distress. Vital signs notable for blood pressure 162/94 mmHg, heart rate 98 bpm (irregularly irregular), respiratory rate 24/min, O2 saturation 89% on room air. Temperature 98.4°F.
+
+PHYSICAL EXAMINATION ON ADMISSION:
+General: Elderly male in mild respiratory distress, sitting upright
+HEENT: JVD estimated at 14 cm H2O
+Cardiovascular: Irregularly irregular rhythm, S3 gallop present, no murmurs appreciated
+Pulmonary: Bilateral crackles to mid-lung fields, decreased breath sounds at bases
+Abdomen: Mild hepatomegaly, no ascites
+Extremities: 3+ pitting edema bilateral lower extremities to the knees
+
+DIAGNOSTIC WORKUP:
+- BNP: 1,840 pg/mL (markedly elevated)
+- Troponin I: 0.08 ng/mL (mildly elevated, stable on serial measurements)
+- Creatinine: 2.1 mg/dL (baseline 1.6)
+- BUN: 48 mg/dL
+- Na: 132 mEq/L (hyponatremia)
+- K: 4.2 mEq/L
+- Glucose: 248 mg/dL
+- HbA1c: 9.2%
+- TSH: 2.4 mIU/L (normal)
+- CBC: WBC 8.4, Hgb 10.2 g/dL (normocytic anemia), Plt 187
+- Chest X-ray: Cardiomegaly, bilateral pleural effusions, interstitial edema consistent with pulmonary vascular congestion
+- ECG: Atrial fibrillation with controlled ventricular rate ~95 bpm, left bundle branch block (known)
+- Echocardiogram (2024-01-16): EF 28-30%, dilated LV, global hypokinesis, moderate mitral regurgitation, estimated RVSP 52 mmHg, moderate pulmonary hypertension
+
+HOSPITAL COURSE:
+The patient was admitted to the cardiology step-down unit and started on IV furosemide 80 mg BID for aggressive diuresis. He was placed on 2L nasal cannula with improvement in O2 saturation to 95%. Sodium and fluid restriction (2g/day, 1.5L/day) were instituted.
+
+By hospital day 3, the patient had diuresed approximately 6 liters net negative with 5 lb weight reduction. IV furosemide was transitioned to oral furosemide 80 mg BID. Lisinopril was held initially due to acute kidney injury (creatinine peaked at 2.4 mg/dL) but was restarted at reduced dose on hospital day 4 as renal function stabilized (creatinine 1.9 mg/dL).
+
+Carvedilol was continued at home dose 12.5 mg BID. Spironolactone 25 mg daily was added.
+
+Atrial fibrillation with heart rate controlled on metoprolol succinate, which was switched to carvedilol. Rate remained controlled throughout admission. Anticoagulation continued with apixaban 5 mg BID. CHA₂DS₂-VASc score 5.
+
+Diabetes management: Endocrinology was consulted. Home metformin was held given CKD and contrast exposure. Insulin glargine 20 units at bedtime plus insulin lispro sliding scale initiated. Patient counseled on dietary modifications and glucose monitoring.
+
+Cardiology recommended consideration of CRT-D given LBBB with EF <35%, however patient deferred to outpatient follow-up.
+
+DISCHARGE MEDICATIONS:
+1. Furosemide 80 mg PO BID (NEW DOSE - previously 40 mg daily)
+2. Lisinopril 5 mg PO daily (REDUCED from 10 mg)
+3. Carvedilol 12.5 mg PO BID
+4. Spironolactone 25 mg PO daily (NEW)
+5. Apixaban 5 mg PO BID
+6. Atorvastatin 40 mg PO nightly
+7. Insulin glargine 20 units subcutaneous at bedtime (NEW)
+8. Aspirin 81 mg PO daily
+
+DISCHARGE INSTRUCTIONS:
+- Daily weight monitoring; call clinic if weight increases >2 lbs in 1 day or >5 lbs in 1 week
+- Sodium restriction <2g/day
+- Fluid restriction 1.5L/day
+- Blood glucose monitoring twice daily
+
+FOLLOW-UP:
+- Heart failure clinic in 7 days
+- Primary care in 2 weeks
+- Endocrinology in 4 weeks
+- Repeat BMP in 1 week (monitor K and creatinine on new spironolactone + lisinopril combination)
+
+DISCHARGE CONDITION: Stable, improved

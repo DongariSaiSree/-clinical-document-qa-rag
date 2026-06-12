@@ -1,0 +1,5 @@
+{
+  "tests/test_chunking.py::TestTokenCount::test_empty_string": true,
+  "tests/test_retrieval.py::TestHybridRetriever::test_retrieve_raises_if_not_built": true,
+  "tests/test_retrieval.py::TestBM25Index::test_build_raises_on_empty": true
+}
